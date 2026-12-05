@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "leonida-kb": {
+      "command": "node",
+      "args": ["../leonida-knowledge-base/src/mcp.ts"]
+    }
+  }
+}

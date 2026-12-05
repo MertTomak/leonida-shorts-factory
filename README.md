@@ -54,6 +54,8 @@ The pipeline ran for a YouTube Shorts channel ("Leonida Guide"). It was stopped 
 
   Rules such as "official means Rockstar's or Take-Two's own page" and "news sources may be at most 3 days old" live in `CLAUDE.md`, and the reviewer enforces them.
 
+- **Knowledge base (RAG) as the agents' memory.** The companion repository [leonida-knowledge-base](https://github.com/MertTomak/leonida-knowledge-base) stores every verified fact as a claim with sources, dates and a verdict computed by rules. It's connected as an MCP server (`.mcp.json`, expects both repositories side by side). The News Scout searches it before researching and adds what it verifies, the Scriptwriter takes facts only from it and cites claim ids, and the Reviewer checks every fact against it.
+
 - **Agents Office dashboard** (`dashboard/`). Claude Code hooks (`.claude/settings.json`, `.claude/hooks/log-event.mjs`) log every subagent start/stop and tool call to `dashboard/events/*.jsonl`. The orchestrator writes progress to `dashboard/status.json` with `dashboard/status.mjs`. `dashboard/server.mjs` serves both to a single-page office view in which each agent has its own room.
 
 ## Repository layout
