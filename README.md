@@ -110,4 +110,4 @@ Daily pipeline: open the folder in Claude Code and run the `daily-production` sk
 
 - The project was originally written in Turkish and translated to English for this repository, code identifiers included. The long strategy documents were condensed rather than translated line by line.
 - The voiceover uses the English macOS voice "Samantha". For Turkish content, change `VOICE` in `04-production/scripts/synthesizeVoice.mjs` to a Turkish voice and set `LOCALE` in `src/brand/tokens.ts` to `tr-TR`.
-- No open-source license has been chosen yet, so all rights are reserved. Remotion has its own license, and some companies need a paid company license: https://www.remotion.dev/license
+- License: MIT (see [LICENSE](LICENSE)) for the code, documents and drawings in this repository. The fonts in `brand/fonts` keep their SIL Open Font License, and the Remotion starter template keeps its own MIT notice (`04-production/LICENSE.md`). Remotion itself is not MIT: it has its own license, and some companies need a paid company license: https://www.remotion.dev/license
