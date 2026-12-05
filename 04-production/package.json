@@ -36,7 +36,9 @@
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",
-    "assets": "node scripts/assets.mjs"
+    "assets": "node scripts/assets.mjs",
+    "typecheck": "tsc",
+    "smoke": "node scripts/smoke.mjs"
   },
   "allowScripts": {
     "esbuild": false

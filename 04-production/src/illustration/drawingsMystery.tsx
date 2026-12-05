@@ -87,7 +87,7 @@ export const GreenPortal: React.FC<Svg> = ({ size, style }) => {
 };
 
 // ---------- Painted van (no brand, flame pattern on the side) ----------
-export const Minibus: React.FC<Svg & { color?: string; shade?: string }> = ({ size, color = P.nightLight, shade = P.night, style }) => (
+export const Minibus: React.FC<Svg & { color?: string; shade?: string }> = ({ size, style }) => (
   <svg viewBox="0 0 650 300" width={size} style={svgStyle(style)}>
     <ellipse cx={325} cy={286} rx={296} ry={12} fill={P.night} opacity={0.35} />
     <path d="M40,230 L40,60 Q40,36 64,36 L470,36 Q500,36 516,60 L586,150 L606,156 Q620,160 620,180 L620,230 Q620,244 604,244 L56,244 Q40,244 40,230 Z" fill={P.purpleLight} />

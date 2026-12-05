@@ -93,22 +93,22 @@ export const scrollIllDurations = (data: CarouselData, fps = 30): number[] => {
   }
   return durations;
 };
-// Timeline in frames: card i is fully visible from start[i]; transition[i] is the first frame of the card i → i+1 transition
+// Timeline in frames: card i is fully visible from start[i]; swaps[i] is the first frame of the card i → i+1 transition
 export const scrollIllTimes = (data: CarouselData, fps: number) => {
   const durations = scrollIllDurations(data, fps).map((s) => Math.round(s * fps));
   const T = Math.round(SCROLL_ILL_TRANSITION * fps);
   const start: number[] = [];
-  const transition: number[] = [];
+  const swaps: number[] = [];
   let t = 0;
   durations.forEach((d, i) => {
     start.push(t);
     t += d;
     if (i < durations.length - 1) {
-      transition.push(t);
+      swaps.push(t);
       t += T;
     }
   });
-  return { durations, T, start, transition, total: t };
+  return { durations, T, start, swaps, total: t };
 };
 export const scrollIllDuration = (data: CarouselData, fps: number) => scrollIllTimes(data, fps).total;
 
@@ -155,9 +155,9 @@ export const ScrollCardIllVideo: React.FC<{ data: CarouselData }> = ({ data }) =
   let e = 0; // k → k+1 transition (0-1)
   let inTransition = -1;
   for (let i = 0; i < n - 1; i++) {
-    if (frame >= z.transition[i] && frame < z.transition[i] + T) {
+    if (frame >= z.swaps[i] && frame < z.swaps[i] + T) {
       inTransition = i;
-      e = interpolate(frame, [z.transition[i], z.transition[i] + T], [0, 1], { ...clampOpts, easing: Easing.inOut(Easing.cubic) });
+      e = interpolate(frame, [z.swaps[i], z.swaps[i] + T], [0, 1], { ...clampOpts, easing: Easing.inOut(Easing.cubic) });
     }
   }
   const p = inTransition >= 0 ? inTransition + e : k;
@@ -173,7 +173,7 @@ export const ScrollCardIllVideo: React.FC<{ data: CarouselData }> = ({ data }) =
   // fill ratio within the card's own duration (progress bar)
   const current = Math.min(n - 1, Math.round(p));
   const currentStart = z.start[current];
-  const currentEnd = current < n - 1 ? z.transition[current] + T : z.total;
+  const currentEnd = current < n - 1 ? z.swaps[current] + T : z.total;
   const fillRatio = interpolate(frame, [currentStart, currentEnd], [0, 1], clampOpts);
 
   // card motion: whip (outgoing to the left, incoming from the right; tilt), breathing while it holds
@@ -181,7 +181,7 @@ export const ScrollCardIllVideo: React.FC<{ data: CarouselData }> = ({ data }) =
     const d = i - p;
     if (Math.abs(d) >= 1) return null;
     const x = d * 1100;
-    const lastFrame = i < n - 1 ? z.transition[i] + T : z.total;
+    const lastFrame = i < n - 1 ? z.swaps[i] + T : z.total;
     const breathe = 1 - BREATH + BREATH * interpolate(frame, [z.start[i], lastFrame], [0, 1], { ...clampOpts, easing: Easing.inOut(Easing.sin) });
     const entry = i === 0 ? pop(frame, 0, 9) : 1;
     return {
@@ -194,8 +194,8 @@ export const ScrollCardIllVideo: React.FC<{ data: CarouselData }> = ({ data }) =
   // background: duo on the cover and CTA, dotted navy on the cards in between
   const duoOpacity = n > 1
     ? Math.max(
-        interpolate(frame, [z.transition[0], z.transition[0] + T], [1, 0], clampOpts),
-        cardList[n - 1].type === "cta" ? interpolate(frame, [z.transition[n - 2], z.transition[n - 2] + T], [0, 1], clampOpts) : 0,
+        interpolate(frame, [z.swaps[0], z.swaps[0] + T], [1, 0], clampOpts),
+        cardList[n - 1].type === "cta" ? interpolate(frame, [z.swaps[n - 2], z.swaps[n - 2] + T], [0, 1], clampOpts) : 0,
       )
     : 1;
 
@@ -205,8 +205,8 @@ export const ScrollCardIllVideo: React.FC<{ data: CarouselData }> = ({ data }) =
     fps,
     pops: [1],
     blips: [],
-    whooshes: z.transition.map((g) => g + 1),
-    dings: hasCta ? [z.transition[n - 2] + T] : [],
+    whooshes: z.swaps.map((g) => g + 1),
+    dings: hasCta ? [z.swaps[n - 2] + T] : [],
     settings: data.sounds,
   });
   const musicVolume = data.musicVolume ?? (data.sounds?.sfx ? SFX_MUSIC_VOLUME : undefined);

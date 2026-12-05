@@ -1,0 +1,81 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  templates:
+    name: Templates (type check, lint, render smoke test)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: 04-production
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: 04-production/package-lock.json
+
+      - run: npm ci
+
+      - name: Type check
+        run: npm run typecheck
+
+      - name: Lint
+        run: npx eslint src
+
+      - name: System libraries for headless Chrome
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libnss3 libdbus-1-3 libatk1.0-0 libgbm-dev libasound2t64 \
+            libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libcups2
+
+      - name: Headless Chrome for Remotion
+        run: npx remotion browser ensure
+
+      - name: Render smoke test (fails on layout check errors)
+        run: npm run smoke
+
+      - name: Upload rendered images
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-renders
+          path: 04-production/output/smoke
+          if-no-files-found: ignore
+
+  agents-office:
+    name: Agents Office (hooks and dashboard)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Event hook writes a dashboard event
+        run: |
+          echo '{"hook_event_name":"SubagentStart","agent_type":"designer","agent_id":"ci","session_id":"ci-run-1"}' \
+            | CLAUDE_PROJECT_DIR="$PWD" .claude/hooks/log-event.sh
+          test "$(jq -r .agent dashboard/events/*.jsonl)" = designer
+          test "$(jq -r .summary dashboard/events/*.jsonl)" = started
+
+      - name: Status helper updates status.json
+        run: |
+          node dashboard/status.mjs new-day
+          node dashboard/status.mjs item ci-item series="Cheat Sheet" format=cheat stage=review agent=reviewer reviewer=FIX round=1
+          test "$(jq -r '.items[0].reviewer' dashboard/status.json)" = FIX
+
+      - name: Dashboard server answers /health and /data
+        run: |
+          node dashboard/server.mjs & sleep 2
+          curl -fsS http://127.0.0.1:8200/health
+          curl -fsS http://127.0.0.1:8200/data | jq -e '.events | length == 1'

@@ -657,6 +657,9 @@ export const CarouselIllCard: React.FC<{ data: CarouselData; index: number; vide
     const drawingCenter: [number, number] = [drawingArea.x + 40 * drawingScale, drawingArea.y + (bottomArea.size + 600 * drawingScale) / 2 - 90 * drawingScale];
     const target = card.nidaTarget === "drawing" && card.drawing ? drawingCenter : saveCenter;
     if (pile && sendW > INNER) errors.push(`card ${no}: SEND button doesn't fit; shorten the bottom line`);
+    // the top row holds SAVE, plus FOLLOW if it sits next to SAVE, plus SEND if it isn't moved to row 2
+    const topRowW = saveW + (followSpot === "save" ? GAP + followW : 0) + (pile ? 0 : GAP + sendW);
+    if (topRowW > INNER) errors.push(`card ${no}: CTA buttons are ${Math.round(topRowW)} px wide but the row is ${INNER} px; they run off the card`);
     // the CTA card already has the "COMMENT BELOW" note; a sticker doing the same job would repeat it
     (card.stickers ?? []).forEach((st) => /comment/i.test(st.text) && errors.push(`card ${no}: sticker "${st.text}" repeats the COMMENT BELOW note; remove it`));
     // blockers (text elements)

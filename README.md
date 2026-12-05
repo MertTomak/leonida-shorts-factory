@@ -1,5 +1,7 @@
 # Leonida Shorts Factory
 
+[![CI](https://github.com/MertTomak/leonida-shorts-factory/actions/workflows/ci.yml/badge.svg)](https://github.com/MertTomak/leonida-shorts-factory/actions/workflows/ci.yml)
+
 A multi-agent content pipeline built on Claude Code. Eight subagents research, plan, write, render, package and review short vertical videos about GTA 6. Every piece goes through a review loop, and a human approves it before anything is published. A local dashboard called "Agents Office" shows which agent is working on what.
 
 The pipeline ran for a YouTube Shorts channel ("Leonida Guide"). It was stopped in December 2026, after YouTube removed one of the videos under its policy on AI-generated content. The code is published here as a working example of agent orchestration, not as a running channel.
@@ -101,6 +103,15 @@ node dashboard/server.mjs    # http://localhost:8200
 ```
 
 Daily pipeline: open the folder in Claude Code and run the `daily-production` skill.
+
+### Tests and CI
+
+Every push and pull request runs [`.github/workflows/ci.yml`](.github/workflows/ci.yml):
+
+- **Templates:** type check, lint, and a render smoke test (`npm run smoke` in `04-production`). The smoke test renders the example carousel, both cheat sheets, the illustration catalogs and a map-list frame on Linux with headless Chrome. The templates check their own layout while rendering (text overflow, a sticker over a mascot's head, buttons running off the card), so a layout regression fails CI, not just a crash. The rendered images are attached to the run.
+- **Agents Office:** the Claude Code event hook writes a dashboard event, the status helper updates `status.json`, and the dashboard server answers `/health` and `/data`.
+
+The knowledge base has its own CI with an eval gate (see [leonida-knowledge-base](https://github.com/MertTomak/leonida-knowledge-base)).
 
 ### Not included
 
