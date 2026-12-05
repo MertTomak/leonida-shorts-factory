@@ -1,0 +1,30 @@
+.DS_Store
+.env
+.agents/
+
+# Remotion project (see 04-production/.gitignore too)
+04-production/node_modules
+04-production/output/
+04-production/public/
+
+# Dashboard runtime data
+dashboard/events/
+dashboard/status.json
+
+# Assets that are not ours to redistribute
+visual-kit/game-images/*.jpg
+visual-kit/game-images/*.png
+brand/music/*.mp3
+brand/music/*.wav
+brand/music/usage.json
+brand/sfx/*.mp3
+brand/sfx/*.wav
+
+# Day-to-day content (kept local)
+01-research/*
+02-plan/*
+03-scripts/*
+05-awaiting-approval/*
+06-published/*
+references/*
+!*/README.md

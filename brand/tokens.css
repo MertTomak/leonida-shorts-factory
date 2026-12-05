@@ -1,0 +1,48 @@
+/* Leonida Guide · design tokens (same values as the brand guide) */
+
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("fonts/BarlowCondensed-Bold.ttf") format("truetype"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 800; src: url("fonts/BarlowCondensed-ExtraBold.ttf") format("truetype"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 900; src: url("fonts/BarlowCondensed-Black.ttf") format("truetype"); }
+@font-face { font-family: "Inter"; font-weight: 100 900; src: url("fonts/Inter-Variable.ttf") format("truetype"); }
+
+:root {
+  /* Background: night purple */
+  --night-900: #120A22;
+  --night-800: #1B0F33;
+  --night-700: #2A1748;
+  --night-600: #3C2264;
+  --night-500: #5A3A8C;
+
+  /* Accents */
+  --neon-pink: #FF3D8B;
+  --sunset: #FF9A3C;
+  --teal: #2EE6D6;
+
+  /* Text */
+  --text: #FFF6EC;
+  --text-secondary: #C9B8E8;
+  --text-muted: #8C7AAE;
+
+  /* Verdict badges */
+  --badge-confirmed: #22C55E;
+  --badge-player-report: #3B82F6;
+  --badge-rumor: #FACC15;
+  --badge-speculation: #F2610D;
+
+  /* Console accents (button table column headers) */
+  --ps5: #4C8DFF;
+  --xbox: #3FD46A;
+
+  /* Gradients */
+  --gradient-sunset: linear-gradient(135deg, #FF3D8B 0%, #FF9A3C 100%);
+  --gradient-bg: radial-gradient(120% 80% at 85% 0%, #3C2264 0%, #1B0F33 55%, #120A22 100%);
+
+  /* Typography */
+  --font-heading: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-text: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  /* Sizes (for a 1080-wide card) */
+  --margin: 72px;
+  --radius: 28px;
+  --radius-small: 14px;
+}

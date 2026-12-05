@@ -1,0 +1,199 @@
+{
+  "data": {
+    "series": "Guide",
+    "verdict": "CONFIRMED",
+    "verdictNote": "Same locations in two separate guides",
+    "topTitle": "HIDDEN CARS",
+    "hook": {
+      "top": "Hiding in garages",
+      "main": "6 HIDDEN CARS",
+      "bottom": "LOCATIONS ON THE MAP"
+    },
+    "hud": {
+      "heading": "GARAGE",
+      "bars": [
+        {
+          "name": "CARS FOUND",
+          "max": 6,
+          "color": "teal"
+        }
+      ]
+    },
+    "items": [
+      {
+        "place": "VESPUCCI ISLAND",
+        "heading": "Green Penumbra FF",
+        "drawing": "car-penumbra",
+        "chipList": [
+          {
+            "text": "MAIBATSU '97 PENUMBRA FF",
+            "color": "teal"
+          }
+        ],
+        "tabs": [
+          {
+            "name": "WHERE",
+            "text": "In the white villa's garage."
+          },
+          {
+            "name": "NOTE",
+            "text": "A nod to a car movie."
+          }
+        ],
+        "boost": {
+          "BULUNAN ARABA": 1
+        }
+      },
+      {
+        "place": "LA PERLE",
+        "heading": "Pink Growler",
+        "drawing": "car-growler",
+        "chipList": [
+          {
+            "text": "PFISTER GROWLER",
+            "color": "teal"
+          },
+          {
+            "text": "CODE LOCK",
+            "color": "yellow"
+          }
+        ],
+        "tabs": [
+          {
+            "name": "WHERE",
+            "text": "Next to Auntie's Place."
+          },
+          {
+            "name": "WHEN",
+            "text": "After Chapter 3."
+          },
+          {
+            "name": "HOW",
+            "text": "Door code: 92665"
+          }
+        ],
+        "boost": {
+          "BULUNAN ARABA": 1
+        }
+      },
+      {
+        "place": "GELLHORN RACEWAY",
+        "heading": "Drift Elegy",
+        "drawing": "car-elegy",
+        "chipList": [
+          {
+            "text": "DRIFTER ELEGY",
+            "color": "teal"
+          }
+        ],
+        "tabs": [
+          {
+            "name": "WHERE",
+            "text": "Behind the race track."
+          },
+          {
+            "name": "TIP",
+            "text": "Look for the yellow shutter."
+          }
+        ],
+        "boost": {
+          "BULUNAN ARABA": 1
+        }
+      },
+      {
+        "place": "KEY LENTO",
+        "heading": "Web-pattern Coquette",
+        "drawing": "car-coquette",
+        "chipList": [
+          {
+            "text": "INVETERO COQUETTE",
+            "color": "teal"
+          },
+          {
+            "text": "CODE LOCK",
+            "color": "yellow"
+          }
+        ],
+        "tabs": [
+          {
+            "name": "WHERE",
+            "text": "At the messy party house."
+          },
+          {
+            "name": "HOW",
+            "text": "Code per one source: 092319"
+          }
+        ],
+        "boost": {
+          "BULUNAN ARABA": 1
+        }
+      },
+      {
+        "place": "AMBROSIA",
+        "heading": "Gold Infernus",
+        "drawing": "car-infernus",
+        "chipList": [
+          {
+            "text": "PEGASSI INFERNUS",
+            "color": "teal"
+          }
+        ],
+        "tabs": [
+          {
+            "name": "WHERE",
+            "text": "In the small house by the water."
+          },
+          {
+            "name": "HOW",
+            "text": "Single source: key copier"
+          }
+        ],
+        "boost": {
+          "BULUNAN ARABA": 1
+        }
+      },
+      {
+        "place": "LEAF LINKS",
+        "heading": "Red Dubsta",
+        "drawing": "car-dubsta",
+        "chipList": [
+          {
+            "text": "BENEFACTOR DUBSTA",
+            "color": "teal"
+          }
+        ],
+        "tabs": [
+          {
+            "name": "WHERE",
+            "text": "In the mansion's locked garage."
+          },
+          {
+            "name": "HOW",
+            "text": "Opens with a puzzle, per one source."
+          }
+        ],
+        "boost": {
+          "BULUNAN ARABA": 1
+        }
+      }
+    ],
+    "closing": {
+      "heading": [
+        "Hunt",
+        "them all"
+      ],
+      "accent": "all",
+      "saveSub": "open it while hunting",
+      "followSub": "next map",
+      "question": "Which one are you getting first?"
+    },
+    "sources": [
+      "Template demo: locations from the channel's research notes (KeenGamer 20.11.2026, BGR 19.11.2026, GTA Companion 02.12.2026, allthings.how 26.11.2026, games.gg 29.11.2026).",
+      "The map is our own drawing, illustrative and not to scale; region layout inferred from public guides."
+    ],
+    "musicVolume": 0.2,
+    "sounds": {
+      "sfx": true
+    }
+  }
+}

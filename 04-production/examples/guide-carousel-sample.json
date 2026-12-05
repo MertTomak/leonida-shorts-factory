@@ -1,0 +1,141 @@
+{
+  "data": {
+    "series": "Leonida's Mysteries",
+    "section": 1,
+    "verdict": "PLAYER REPORT",
+    "verdictNote": "Single source · not verified · template sample",
+    "verdictNoteShort": "Single source, not verified",
+    "variant": "night",
+    "sample": true,
+    "styleObj": "illustration",
+    "illTheme": "guide",
+    "sources": [
+      "Template sample: texts are placeholders, not game info."
+    ],
+    "cardList": [
+      {
+        "type": "cover",
+        "heading": [
+          "How do you find",
+          "the hidden garage?"
+        ],
+        "accent": "hidden",
+        "promise": "Where it is, how to get there, what's inside: one swipe.",
+        "drawing": "garage-hidden",
+        "stickers": [
+          {
+            "text": "No spoilers",
+            "color": "teal",
+            "icon": "tick",
+            "place": "top-right",
+            "size": 46
+          }
+        ],
+        "mascot": "both"
+      },
+      {
+        "type": "info",
+        "category": "Where's the door?",
+        "drawing": "garage-open",
+        "stickers": [
+          {
+            "text": "Opens at night",
+            "bottom": "player report",
+            "color": "yellow",
+            "icon": "clockIcon",
+            "place": "top-left"
+          },
+          {
+            "text": "Free",
+            "color": "money",
+            "place": "bottom-right"
+          }
+        ],
+        "explanation": "The door is behind the ivy and hard to spot from the street. It opens by itself when you get close.",
+        "inGameName": "Sample Garage",
+        "sourceNote": "Opening time varies by source"
+      },
+      {
+        "type": "map",
+        "category": "How to get there?",
+        "map": {
+          "coast": "left",
+          "islands": true,
+          "route": [
+            [
+              0.42,
+              0.9
+            ],
+            [
+              0.5,
+              0.62
+            ],
+            [
+              0.68,
+              0.56
+            ],
+            [
+              0.74,
+              0.3
+            ]
+          ],
+          "star": [
+            [
+              0.88,
+              0.74
+            ]
+          ]
+        },
+        "stickers": [
+          {
+            "text": "Target",
+            "color": "pink",
+            "icon": "star"
+          }
+        ],
+        "recipe": [
+          "Drive north on the coast road.",
+          "Turn right after the park.",
+          "Stop on the street with flags."
+        ]
+      },
+      {
+        "type": "stepList",
+        "category": "To get inside",
+        "bg": "petrol",
+        "drawing": "flashlight",
+        "stepList": [
+          {
+            "text": "Go to the area at night.",
+            "icon": "clockIcon"
+          },
+          {
+            "text": "Find the ivy wall.",
+            "icon": "magnifier"
+          },
+          {
+            "text": "Wait a few seconds in front of the door.",
+            "icon": "lockOpen"
+          }
+        ],
+        "sourceNote": "Single player report"
+      },
+      {
+        "type": "summary",
+        "heading": "Cheat list",
+        "items": [
+          "Go at night",
+          "Find the ivy wall",
+          "Wait at the door",
+          "Save before leaving"
+        ],
+        "footnote": "Template sample; verified by a source before publishing."
+      },
+      {
+        "type": "cta",
+        "question": "Which mystery should be next?",
+        "followSub": "for part 2"
+      }
+    ]
+  }
+}

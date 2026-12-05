@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" width="1000" height="1250">
+  <title>Leonida · illustrative region map (Leonida Guide drawing, not to scale)</title>
+  <defs>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0 H0 V50" fill="none" stroke="#2A1748" stroke-width="2"/>
+    </pattern>
+    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3C2264"/>
+      <stop offset="1" stop-color="#2A1748"/>
+    </linearGradient>
+  </defs>
+
+  <!-- sea -->
+  <rect width="1000" height="1250" fill="#120A22"/>
+  <rect width="1000" height="1250" fill="url(#grid)"/>
+
+  <!-- land (low-poly coast; outer coast only, no inner borders) -->
+  <g id="land">
+    <polygon points="40,150 220,120 420,140 600,110 700,150 720,260 760,420 800,600 830,760 800,900 720,980 640,1010 560,960 500,860 440,760 400,640 340,520 280,420 200,330 90,280 40,230"
+             fill="url(#land)" stroke="#5A3A8C" stroke-width="6" stroke-linejoin="bevel"/>
+    <!-- surface facets (texture only, not borders) -->
+    <g fill="#FFF6EC" opacity="0.04">
+      <polygon points="220,120 420,140 340,300"/>
+      <polygon points="600,110 700,150 720,260 560,300"/>
+      <polygon points="340,520 560,500 440,760"/>
+      <polygon points="760,420 800,600 640,560"/>
+      <polygon points="500,860 720,980 640,1010"/>
+    </g>
+    <!-- Lake Leonida (center) -->
+    <polygon points="560,520 620,505 660,540 655,600 600,620 555,585" fill="#120A22" stroke="#2EE6D6" stroke-opacity="0.5" stroke-width="4"/>
+    <!-- Leonida Keys: island chain in the south -->
+    <g fill="#2A1748" stroke="#5A3A8C" stroke-width="4" stroke-linejoin="bevel">
+      <polygon points="610,1040 650,1030 660,1055 620,1066"/>
+      <polygon points="560,1075 598,1070 600,1092 562,1098"/>
+      <polygon points="500,1105 540,1100 544,1120 504,1128"/>
+      <polygon points="440,1128 480,1124 482,1142 444,1148"/>
+      <polygon points="380,1145 418,1142 420,1160 384,1164"/>
+    </g>
+  </g>
+
+  <!-- mountain symbol (northern edge, Mount Kalaga) -->
+  <g fill="#FFF6EC" opacity="0.5">
+    <polygon points="400,190 430,142 460,190"/>
+    <polygon points="440,190 466,152 494,190"/>
+  </g>
+
+  <!-- pins and labels -->
+  <g id="labels" font-family="'Barlow Condensed','Arial Narrow',Arial,sans-serif" font-weight="800">
+    <g fill="#FF3D8B" stroke="#120A22" stroke-width="3">
+      <circle cx="450" cy="205" r="11"/>
+      <circle cx="285" cy="430" r="11"/>
+      <circle cx="510" cy="500" r="11"/>
+      <circle cx="560" cy="870" r="11"/>
+      <circle cx="800" cy="800" r="11"/>
+      <circle cx="510" cy="1115" r="11"/>
+    </g>
+    <g fill="#FFF6EC" font-size="38" paint-order="stroke" stroke="#120A22" stroke-width="8" stroke-linejoin="round">
+      <text x="450" y="100" text-anchor="middle">MOUNT KALAGA</text>
+      <text x="250" y="405" text-anchor="middle">PORT GELLHORN</text>
+      <text x="500" y="470" text-anchor="end">AMBROSIA</text>
+      <text x="540" y="882" text-anchor="end">GRASSRIVERS</text>
+      <text x="785" y="770" text-anchor="end">VICE CITY</text>
+      <text x="530" y="1180">LEONIDA KEYS</text>
+    </g>
+    <g fill="#2EE6D6" font-size="24" paint-order="stroke" stroke="#120A22" stroke-width="6" stroke-linejoin="round">
+      <text x="450" y="128" text-anchor="middle">NATIONAL PARK</text>
+      <text x="608" y="652" text-anchor="middle">LAKE LEONIDA</text>
+    </g>
+  </g>
+
+  <!-- compass -->
+  <g transform="translate(900 120)">
+    <circle r="46" fill="#1B0F33" stroke="#5A3A8C" stroke-width="4"/>
+    <polygon points="0,-36 12,0 0,6 -12,0" fill="#FF3D8B"/>
+    <polygon points="0,36 12,0 0,6 -12,0" fill="#8C7AAE"/>
+    <text y="-52" text-anchor="middle" font-family="'Barlow Condensed',Arial,sans-serif" font-weight="800" font-size="28" fill="#FFF6EC">N</text>
+  </g>
+
+  <!-- title and notice -->
+  <g font-family="'Barlow Condensed','Arial Narrow',Arial,sans-serif">
+    <rect x="40" y="1040" width="300" height="150" rx="20" fill="#1B0F33" stroke="#5A3A8C" stroke-width="4"/>
+    <text x="64" y="1094" font-weight="900" font-size="44" fill="#FFF6EC">LEONIDA</text>
+    <text x="64" y="1132" font-weight="800" font-size="28" fill="#2EE6D6">ILLUSTRATIVE · NOT TO SCALE</text>
+    <text x="64" y="1166" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="18" fill="#8C7AAE">Not the game map · @leonidaguide</text>
+  </g>
+</svg>

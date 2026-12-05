@@ -1,0 +1,64 @@
+{
+  "data": {
+    "series": "GTA 6",
+    "section": 1,
+    "verdict": "PLAYER REPORT",
+    "verdictNote": "Awaiting verification",
+    "variant": "night",
+    "sample": true,
+    "sources": [
+      "Test content: the buttons are placeholders, not verified by a source."
+    ],
+    "hook": "Win with your fists!",
+    "hookSub": "Basic fight controls in 30 seconds",
+    "hookCaption": "Out of guns? No problem",
+    "metaphor": "barrier",
+    "whyItMatters": {
+      "text": "When ammo runs out or you need to stay quiet, melee is your only option.",
+      "caption": "If ammo runs out or you need to stay quiet let your fists talk"
+    },
+    "stepList": [
+      {
+        "heading": "Lock on",
+        "text": "Pick the target first, then hit.",
+        "ps5": [
+          "ps5/L2"
+        ],
+        "xbox": [
+          "xbox/LT"
+        ],
+        "seconds": 7,
+        "caption": "Lock on to the rival first or your punches miss"
+      },
+      {
+        "heading": "Hit",
+        "text": "Light hits are fast, heavy hits are strong.",
+        "ps5": [
+          "ps5/circle"
+        ],
+        "xbox": [
+          "xbox/B"
+        ],
+        "seconds": 7,
+        "caption": "Chain light hits and finish with a heavy one"
+      },
+      {
+        "heading": "Block",
+        "text": "Take the hit, then answer right away.",
+        "ps5": [
+          "ps5/triangle"
+        ],
+        "xbox": [
+          "xbox/Y"
+        ],
+        "seconds": 7,
+        "caption": "Block before the rival hits then answer right away"
+      }
+    ],
+    "closing": {
+      "summary": "Lock on, hit, block: basic fighting in three steps.",
+      "question": "Which one do you use the most?",
+      "caption": "Save it open it while playing and tell us in the comments"
+    }
+  }
+}

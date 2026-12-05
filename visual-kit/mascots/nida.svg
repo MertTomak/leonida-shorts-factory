@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <title>Nida · Leonida Guide mascot (crocodile)</title>
+  <!-- shadow -->
+  <ellipse cx="200" cy="584" rx="120" ry="12" fill="#000" opacity="0.25"/>
+  <!-- tail -->
+  <polygon points="150,508 70,548 26,576 96,572 172,550" fill="#17A89B"/>
+  <polygon points="70,548 26,576 96,572" fill="#118C81"/>
+  <polygon points="110,530 120,516 128,532" fill="#5CF0E3"/>
+  <polygon points="80,548 88,536 96,550" fill="#5CF0E3"/>
+  <!-- legs -->
+  <polygon points="166,516 202,516 206,574 162,574" fill="#17A89B"/>
+  <polygon points="226,516 262,516 266,574 222,574" fill="#17A89B"/>
+  <polygon points="154,572 210,570 212,584 152,584" fill="#118C81"/>
+  <polygon points="216,572 272,570 274,584 214,584" fill="#118C81"/>
+  <!-- body -->
+  <g>
+    <polygon points="213,445 140,400 176,360" fill="#5CF0E3"/>
+    <polygon points="213,445 176,360 250,356" fill="#2EE6D6"/>
+    <polygon points="213,445 250,356 286,400" fill="#1FC9BA"/>
+    <polygon points="213,445 286,400 292,480" fill="#17A89B"/>
+    <polygon points="213,445 292,480 260,530" fill="#118C81"/>
+    <polygon points="213,445 260,530 170,532" fill="#17A89B"/>
+    <polygon points="213,445 170,532 134,480" fill="#1FC9BA"/>
+    <polygon points="213,445 134,480 140,400" fill="#2EE6D6"/>
+  </g>
+  <!-- belly -->
+  <polygon points="182,392 244,392 258,470 236,520 190,520 168,470" fill="#B8FFF6"/>
+  <g stroke="#7FE8DC" stroke-width="4">
+    <line x1="178" y1="420" x2="250" y2="420"/>
+    <line x1="172" y1="450" x2="255" y2="450"/>
+    <line x1="172" y1="480" x2="254" y2="480"/>
+    <line x1="184" y1="506" x2="242" y2="506"/>
+  </g>
+  <!-- arms -->
+  <polygon points="272,414 316,436 310,456 268,440" fill="#1FC9BA"/>
+  <polygon points="310,436 326,432 324,452 310,456" fill="#17A89B"/>
+  <polygon points="150,416 116,446 126,460 160,440" fill="#1FC9BA"/>
+  <!-- head -->
+  <polygon points="146,338 150,298 176,252 240,242 270,270 276,330 250,362 170,362" fill="#2EE6D6"/>
+  <polygon points="176,252 240,242 214,286" fill="#5CF0E3"/>
+  <polygon points="146,338 170,362 200,330" fill="#1FC9BA"/>
+  <!-- snout -->
+  <polygon points="250,278 344,292 352,316 262,318" fill="#5CF0E3"/>
+  <polygon points="262,318 352,316 342,336 256,346" fill="#1FC9BA"/>
+  <circle cx="334" cy="298" r="4" fill="#118C81"/>
+  <circle cx="320" cy="296" r="4" fill="#118C81"/>
+  <polyline points="262,326 300,332 340,324" fill="none" stroke="#118C81" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+  <polygon points="286,328 294,328 290,338" fill="#FFF6EC"/>
+  <polygon points="314,329 322,328 318,338" fill="#FFF6EC"/>
+  <!-- eyes -->
+  <polygon points="182,256 196,226 222,226 228,256" fill="#1FC9BA"/>
+  <circle cx="206" cy="244" r="12" fill="#FFF6EC"/>
+  <circle cx="210" cy="244" r="6" fill="#120A22"/>
+  <circle cx="212" cy="241" r="2" fill="#FFF6EC"/>
+  <polygon points="226,252 238,230 258,234 260,262" fill="#1FC9BA"/>
+  <circle cx="244" cy="248" r="10" fill="#FFF6EC"/>
+  <circle cx="248" cy="248" r="5" fill="#120A22"/>
+  <!-- headphones -->
+  <polyline points="156,306 158,232 200,206 244,214 262,256" fill="none" stroke="#FF9A3C" stroke-width="12" stroke-linejoin="bevel" stroke-linecap="round"/>
+  <polygon points="140,292 170,286 174,336 144,340" fill="#FF9A3C"/>
+  <polygon points="148,298 166,296 168,330 150,332" fill="#E27A1F"/>
+  <circle cx="158" cy="314" r="5" fill="#FF3D8B"/>
+</svg>

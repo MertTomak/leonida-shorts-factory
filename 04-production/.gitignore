@@ -1,0 +1,18 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Rendered output
+out
+output
+
+# Copies made by scripts/assets.mjs and produce.mjs
+public/kit
+public/fonts
+public/music
+public/voiceover
+
+# Voiceover listening copies and props files
+voice-tests
+temp_props_*.json

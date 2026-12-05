@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <title>Leo · Leonida Guide mascot (flamingo)</title>
+  <!-- shadow -->
+  <ellipse cx="190" cy="584" rx="95" ry="12" fill="#000" opacity="0.25"/>
+  <!-- legs -->
+  <g stroke="#D92E73" stroke-width="9" stroke-linecap="round" stroke-linejoin="bevel" fill="none">
+    <polyline points="175,392 182,480 176,578"/>
+    <polyline points="205,392 238,468 198,500 206,578"/>
+  </g>
+  <g fill="#D92E73">
+    <polygon points="160,578 196,574 200,584 158,586"/>
+    <polygon points="192,578 228,574 232,584 190,586"/>
+    <circle cx="182" cy="480" r="7"/>
+    <circle cx="238" cy="468" r="7"/>
+  </g>
+  <!-- tail -->
+  <polygon points="88,318 40,296 58,330 92,346" fill="#E8307C"/>
+  <polygon points="40,296 70,312 58,330" fill="#C9266A"/>
+  <!-- body (low poly) -->
+  <g>
+    <polygon points="180,325 88,318 130,262" fill="#FF5C9E"/>
+    <polygon points="180,325 130,262 212,250" fill="#FF7AB0"/>
+    <polygon points="180,325 212,250 270,290" fill="#FF5C9E"/>
+    <polygon points="180,325 270,290 282,340" fill="#FF3D8B"/>
+    <polygon points="180,325 282,340 242,392" fill="#E8307C"/>
+    <polygon points="180,325 242,392 160,402" fill="#D92E73"/>
+    <polygon points="180,325 160,402 100,372" fill="#E8307C"/>
+    <polygon points="180,325 100,372 88,318" fill="#FF3D8B"/>
+  </g>
+  <!-- wing -->
+  <polygon points="128,292 222,280 252,330 166,354" fill="#E8307C"/>
+  <polygon points="166,354 252,330 214,364" fill="#C9266A"/>
+  <polyline points="140,300 220,292 240,326" fill="none" stroke="#FF7AB0" stroke-width="4" stroke-linejoin="bevel"/>
+  <!-- neck -->
+  <polyline points="244,282 274,238 228,200 236,158 254,128" fill="none" stroke="#FF3D8B" stroke-width="28" stroke-linejoin="bevel" stroke-linecap="round"/>
+  <polyline points="252,276 278,238 236,202 244,160" fill="none" stroke="#FF7AB0" stroke-width="8" stroke-linejoin="bevel" stroke-linecap="round" opacity="0.8"/>
+  <g transform="translate(262 112) scale(1.45) translate(-262 -112)">
+  <!-- head -->
+  <polygon points="234,122 246,92 276,86 296,104 288,132 256,138" fill="#FF5C9E"/>
+  <polygon points="246,92 276,86 262,112" fill="#FF7AB0"/>
+  <polygon points="234,122 262,112 256,138" fill="#E8307C"/>
+  <!-- beak -->
+  <polygon points="290,100 332,110 326,128 296,128" fill="#FFE3D1"/>
+  <polygon points="326,110 342,114 336,144 322,132" fill="#2A1748"/>
+  <!-- cap (worn backwards) -->
+  <polygon points="238,96 250,72 282,68 296,90 268,96" fill="#FF9A3C"/>
+  <polygon points="250,72 282,68 266,84" fill="#FFB86B"/>
+  <polygon points="240,92 206,98 210,108 246,102" fill="#E27A1F"/>
+  <circle cx="268" cy="68" r="5" fill="#2EE6D6"/>
+  <!-- glasses -->
+  <polygon points="256,100 292,98 290,114 262,116" fill="#FF9A3C"/>
+  <polygon points="262,103 286,102 285,110 265,111" fill="#2A1748"/>
+  <line x1="256" y1="104" x2="238" y2="110" stroke="#E27A1F" stroke-width="4"/>
+  <polygon points="268,104 276,104 272,108" fill="#2EE6D6"/>
+  </g>
+</svg>

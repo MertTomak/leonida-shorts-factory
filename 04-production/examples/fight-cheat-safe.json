@@ -1,0 +1,104 @@
+{
+  "data": {
+    "series": "Cheat Sheet",
+    "verdict": "PLAYER REPORT",
+    "verdictNote": "Awaiting verification",
+    "variant": "teal",
+    "sample": true,
+    "sources": [
+      "Test content: the buttons are placeholders, not verified by a source."
+    ],
+    "heading": "Basic fight controls",
+    "accent": "fight",
+    "promise": "One screen, two consoles",
+    "items": [
+      {
+        "heading": "Lock on",
+        "ps5": [
+          "ps5/L2",
+          "hold"
+        ],
+        "xbox": [
+          "xbox/LT",
+          "hold"
+        ],
+        "explanation": "Pick the target first."
+      },
+      {
+        "heading": "Light hit",
+        "ps5": [
+          "ps5/circle"
+        ],
+        "xbox": [
+          "xbox/B"
+        ],
+        "explanation": "Fast punch combo."
+      },
+      {
+        "heading": "Heavy hit",
+        "ps5": [
+          "ps5/L2",
+          "+",
+          "ps5/circle"
+        ],
+        "xbox": [
+          "xbox/LT",
+          "+",
+          "xbox/B"
+        ],
+        "explanation": "Slow but strong."
+      },
+      {
+        "heading": "Block",
+        "ps5": [
+          "ps5/triangle"
+        ],
+        "xbox": [
+          "xbox/Y"
+        ],
+        "explanation": "Take the hit."
+      },
+      {
+        "heading": "Counterattack",
+        "ps5": [
+          "ps5/triangle",
+          "+",
+          "ps5/circle"
+        ],
+        "xbox": [
+          "xbox/Y",
+          "+",
+          "xbox/B"
+        ],
+        "explanation": "Right after a block."
+      }
+    ],
+    "basicControls": [
+      {
+        "action": "Move",
+        "ps5": [
+          "ps5/left-stick"
+        ],
+        "xbox": [
+          "xbox/left-stick"
+        ]
+      },
+      {
+        "action": "Camera",
+        "ps5": [
+          "ps5/right-stick"
+        ],
+        "xbox": [
+          "xbox/right-stick"
+        ]
+      }
+    ],
+    "tips": [
+      "Don't hit without locking on.",
+      "Keep your back to a wall."
+    ],
+    "safeArea": true,
+    "safeAreaLine": true,
+    "reelsHook": "GTA 6 BASIC BUTTONS · SAVE"
+  }
+}

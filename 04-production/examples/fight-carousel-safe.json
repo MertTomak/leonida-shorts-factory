@@ -1,0 +1,214 @@
+{
+  "data": {
+    "series": "Guide",
+    "section": 1,
+    "verdict": "PLAYER REPORT",
+    "verdictNote": "Awaiting verification · test content",
+    "variant": "night",
+    "sample": true,
+    "sources": [
+      "Test content: the buttons are placeholders, not verified by a source."
+    ],
+    "cardList": [
+      {
+        "type": "cover",
+        "heading": "GTA 6 basic fight controls",
+        "accent": "fight",
+        "promise": "Punch, block and dodge: both consoles at a glance.",
+        "mascot": "both"
+      },
+      {
+        "type": "content",
+        "category": "Why it matters?",
+        "heading": "Out of guns doesn't mean out",
+        "accent": "guns",
+        "text": "Melee helps when you're out of ammo or need to stay quiet. Lock on first, then hit.",
+        "tip": "The buttons below are placeholders. They get checked against two sources before publishing."
+      },
+      {
+        "type": "content",
+        "category": "Basic moves",
+        "heading": "Lock on and hit",
+        "accent": "Lock",
+        "keyCaps": [
+          {
+            "action": "Lock on",
+            "ps5": [
+              "ps5/L2",
+              "hold"
+            ],
+            "xbox": [
+              "xbox/LT",
+              "hold"
+            ]
+          },
+          {
+            "action": "Light hit",
+            "ps5": [
+              "ps5/circle"
+            ],
+            "xbox": [
+              "xbox/B"
+            ]
+          },
+          {
+            "action": "Heavy hit",
+            "ps5": [
+              "ps5/L2",
+              "+",
+              "ps5/circle"
+            ],
+            "xbox": [
+              "xbox/LT",
+              "+",
+              "xbox/B"
+            ]
+          }
+        ],
+        "tip": "Hit without locking on and your punches may miss."
+      },
+      {
+        "type": "content",
+        "category": "Defense",
+        "heading": "Block and hit back",
+        "accent": "Block",
+        "keyCaps": [
+          {
+            "action": "Block",
+            "ps5": [
+              "ps5/triangle"
+            ],
+            "xbox": [
+              "xbox/Y"
+            ]
+          },
+          {
+            "action": "Dodge",
+            "ps5": [
+              "ps5/cross"
+            ],
+            "xbox": [
+              "xbox/A"
+            ]
+          },
+          {
+            "action": "Counterattack",
+            "ps5": [
+              "ps5/triangle",
+              "+",
+              "ps5/circle"
+            ],
+            "xbox": [
+              "xbox/Y",
+              "+",
+              "xbox/B"
+            ]
+          }
+        ],
+        "tip": "Block right before the rival hits, then hit back."
+      },
+      {
+        "type": "content",
+        "category": "Move",
+        "heading": "Control the distance",
+        "accent": "distance",
+        "keyCaps": [
+          {
+            "action": "Close in / back off",
+            "ps5": [
+              "ps5/left-stick"
+            ],
+            "xbox": [
+              "xbox/left-stick"
+            ]
+          },
+          {
+            "action": "Camera",
+            "ps5": [
+              "ps5/right-stick"
+            ],
+            "xbox": [
+              "xbox/right-stick"
+            ]
+          }
+        ],
+        "tip": "Against more than one rival, keep your back to a wall."
+      },
+      {
+        "type": "summary",
+        "heading": "Save it, check while playing",
+        "lines": [
+          {
+            "action": "Lock on",
+            "ps5": [
+              "ps5/L2"
+            ],
+            "xbox": [
+              "xbox/LT"
+            ]
+          },
+          {
+            "action": "Light hit",
+            "ps5": [
+              "ps5/circle"
+            ],
+            "xbox": [
+              "xbox/B"
+            ]
+          },
+          {
+            "action": "Heavy hit",
+            "ps5": [
+              "ps5/L2",
+              "+",
+              "ps5/circle"
+            ],
+            "xbox": [
+              "xbox/LT",
+              "+",
+              "xbox/B"
+            ]
+          },
+          {
+            "action": "Block",
+            "ps5": [
+              "ps5/triangle"
+            ],
+            "xbox": [
+              "xbox/Y"
+            ]
+          },
+          {
+            "action": "Dodge",
+            "ps5": [
+              "ps5/cross"
+            ],
+            "xbox": [
+              "xbox/A"
+            ]
+          },
+          {
+            "action": "Counterattack",
+            "ps5": [
+              "ps5/triangle",
+              "+",
+              "ps5/circle"
+            ],
+            "xbox": [
+              "xbox/Y",
+              "+",
+              "xbox/B"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "cta",
+        "question": "Which move do you use the most?",
+        "cont": "Part 2: hidden fight moves. Follow so you don't miss it."
+      }
+    ],
+    "safeArea": true,
+    "safeAreaLine": true
+  }
+}

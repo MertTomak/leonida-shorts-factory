@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" width="160" height="96">
+  <rect x="4" y="14" width="152" height="68" rx="20" fill="#2A1748" stroke="#5A3A8C" stroke-width="4"/>
+  <path d="M20 38 H36 M20 48 H36 M20 58 H36" stroke="#FFF6EC" stroke-width="5" stroke-linecap="round"/>
+  <text x="96" y="60" text-anchor="middle" font-family="'Barlow Condensed','Arial Narrow',Arial,sans-serif" font-weight="800" font-size="30" fill="#FFF6EC">OPTIONS</text>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "agents-office",
+      "runtimeExecutable": "/bin/bash",
+      "runtimeArgs": ["-lc", ". ~/.nvm/nvm.sh >/dev/null; nvm use 24 >/dev/null; node dashboard/server.mjs"],
+      "port": 8200,
+      "url": "http://127.0.0.1:8200"
+    }
+  ]
+}
